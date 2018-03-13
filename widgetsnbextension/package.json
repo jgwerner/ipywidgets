@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "clean": "rimraf widgetsnbextension/static",
-    "build": "webpack",
+    "build": "node init && webpack",
     "test": "echo \"Error: no test specified\" && exit 1",
     "prepublish": "npm run clean && npm run build"
   },

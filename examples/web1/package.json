@@ -6,7 +6,7 @@
   "main": "index.js",
   "scripts": {
     "clean": "rimraf built",
-    "build": "webpack",
+    "build": "node init && webpack",
     "test": "npm run test:firefox && npm run test:chrome",
     "test:default": "karma start karma.config.js --log-level debug",
     "test:firefox": "npm run test:default -- --browsers Firefox",

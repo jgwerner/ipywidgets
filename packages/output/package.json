@@ -6,8 +6,8 @@
   "typings": "lib/index.d.ts",
   "scripts": {
     "clean": "rimraf lib",
-    "build:src": "tsc --project src",
-    "build": "npm run build:src",
+    "build:src": "node init && tsc --project src",
+    "build": "node init && npm run build:src",
     "lint": "tslint --project tslint.json --format stylish",
     "test": "echo \"Error: no test specified\" && exit 1",
     "prepublish": "npm run clean && npm run build"
