@@ -6,8 +6,8 @@
     "examples/*"
   ],
   "scripts": {
-    "build": "lerna run build --ignore \"@jupyter-widgets/example-*\"",
-    "build:examples": "lerna run build --scope \"@jupyter-widgets/example-*\" --include-filtered-dependencies",
+    "build": "node init && lerna run build --ignore \"@jupyter-widgets/example-*\"",
+    "build:examples": "node init && lerna run build --scope \"@jupyter-widgets/example-*\" --include-filtered-dependencies",
     "clean": "lerna run clean",
     "integrity": "node scripts/package-integrity.js",
     "lint": "lerna run lint",

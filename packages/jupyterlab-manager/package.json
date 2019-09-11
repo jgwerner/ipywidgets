@@ -27,8 +27,8 @@
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "scripts": {
-    "build": "npm run build:src",
-    "build:src": "tsc",
+    "build": "node init && npm run build:src",
+    "build:src": "node init && tsc",
     "clean": "rimraf docs && rimraf lib && rimraf tsconfig.tsbuildinfo",
     "docs": "typedoc --mode file --module commonjs --excludeNotExported --target es5 --moduleResolution node --out docs/ src",
     "lint": "tslint --project tslint.json --format stylish",
