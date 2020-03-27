@@ -7,7 +7,7 @@
   "author": "IPython",
   "main": "lib/index.js",
   "scripts": {
-    "build": "npm run clean && tsc && node scripts/copyfiles.js && webpack",
+    "build": "node init && npm run clean && tsc && node scripts/copyfiles.js && webpack",
     "clean": "rimraf lib && rimraf tsconfig.tsbuildinfo && rimraf built",
     "host": "http-server",
     "test": "npm run test:default",

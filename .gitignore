@@ -20,7 +20,6 @@ __pycache__
 .tern-project
 npm-debug.log
 .pytest_cache
-.vscode/*
 !.vscode/extensions.json
 
 widgetsnbextension/widgetsnbextension/static
@@ -35,3 +34,4 @@ index.built.js.map
 temp/*
 
 tsconfig.tsbuildinfo
+config.bat

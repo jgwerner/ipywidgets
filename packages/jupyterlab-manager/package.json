@@ -27,8 +27,8 @@
   "main": "lib/index.js",
   "typings": "lib/index.d.ts",
   "scripts": {
-    "build": "npm run build:src",
-    "build:src": "tsc --build",
+    "build": "node init && npm run build:src",
+    "build:src": "node init && tsc --build",
     "clean": "rimraf docs && rimraf lib && rimraf tsconfig.tsbuildinfo",
     "docs": "typedoc --mode file --module esnext --excludeNotExported --target es2017 --moduleResolution node --out docs/ src",
     "prepublish": "npm run clean && npm run build"

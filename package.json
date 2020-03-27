@@ -6,9 +6,9 @@
     "examples/*"
   ],
   "scripts": {
-    "build": "lerna run build --ignore \"@jupyter-widgets/example-*\"",
-    "build:examples": "lerna run build --scope \"@jupyter-widgets/example-*\" --include-filtered-dependencies",
-    "build:test": "lerna run build:test --ignore \"@jupyter-widgets/example-*\"",
+    "build": "node init && lerna run build --ignore \"@jupyter-widgets/example-*\"",
+    "build:examples": "node init && lerna run build --scope \"@jupyter-widgets/example-*\" --include-filtered-dependencies",
+    "build:test": "node init && lerna run build:test --ignore \"@jupyter-widgets/example-*\"",
     "clean": "lerna run clean",
     "eslint": "eslint . --fix --ignore-path .gitignore --ext .ts,.tsx",
     "eslint:check": "eslint . --ignore-path .gitignore --ext .ts,.tsx",
